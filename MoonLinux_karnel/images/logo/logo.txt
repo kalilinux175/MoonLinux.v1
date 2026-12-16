@@ -1,1 +1,4 @@
 
+│   │   │   ├── moonlinux-logo.png
+│   │   │   ├── moonlinux-logo-white.png
+│   │   │   └── moonlinux-icon.png
